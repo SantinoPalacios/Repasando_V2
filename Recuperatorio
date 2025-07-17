@@ -1,0 +1,6 @@
+Hoy 17/7/2025 estamos haciendo un recuperatorio de la parte HitHub.
+1) pwd sirve para sacar la localizacion del usuario en la termnial ( saca la ruta )
+2) Git remote add origin " Link ", sirve para agregar un link del github, para poder sincronizar el hitbub con la terminal o pc y mandar los archivos seleccionados, sin el no podrias añadir archivos o pushearlos.
+3) Github es una herramienta clave para los programadores para que los mismos puedan hacer una misma tarea a la vez.
+4) Commitear un archivo sirve para poder mandar el archivo con el push.
+
